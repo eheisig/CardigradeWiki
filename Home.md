@@ -1,0 +1,25 @@
+# 🦠 Cardigrades — Wiki
+
+> *A micro-creature card game of survival, strategy, and block-busting.*
+
+---
+
+Welcome to the Cardigrades wiki! Use the links below to navigate.
+
+## 📚 Contents
+
+- [Rules & Gameplay](./Rules.md)
+- [Cards](./Cards.md)
+- [Glossary](./Glossary.md)
+
+---
+
+## What is Cardigrades?
+
+Cardigrades is a two-player card game inspired by tardigrades — the famously indestructible microscopic animals. Players build boards of Cardigrade creatures and use their abilities to break through the opponent's **Block cards** and deal a direct hit to win the game.
+
+The game rewards clever sequencing, energy management, and knowing when to block and when to strike.
+
+---
+
+*Last updated: April 2026*
