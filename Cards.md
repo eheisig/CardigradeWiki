@@ -16,6 +16,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ## Cardigrades
 
 ### 🚀 Astrograde
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 3⚡  | 3     | 2      |
@@ -26,6 +27,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🔭 Dr. Beach
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 2⚡  | 3     | 2      |
@@ -38,6 +40,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🛡️ Guardigrade
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 5⚡  | 5     | 3      |
@@ -51,6 +54,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🍄 Hypnosporum
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 3⚡  | 2     | 2      |
@@ -61,6 +65,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 📗 Dr. St Clair
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 3⚡  | 3     | 3      |
@@ -73,6 +78,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🦛 Tardigiant
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 6⚡  | 5     | 5      |
@@ -83,6 +89,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🎨 Artigrade
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 3⚡  | 3     | 2      |
@@ -93,6 +100,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🕊️ Martyrgrade
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 2⚡  | 2     | 4      |
@@ -103,6 +111,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🎯 Tardifate
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 1⚡  | 1     | 1 (0)  |
@@ -113,6 +122,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 💧 Crudegrade
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 2⚡  | 2     | 1      |
@@ -123,6 +133,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 📦 Cargograde
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 4⚡  | 5     | 0      |
@@ -133,6 +144,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🪐 Exocosmic Regolith
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 3⚡  | 0     | 4      |
@@ -143,6 +155,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 😎 Yung Grady
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 4⚡  | 4     | 5      |
@@ -153,6 +166,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🚂 Tardifreight Train *(Vault)*
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 7⚡  | 7     | 7      |
@@ -165,6 +179,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 💚 Tardijade
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 2⚡  | 1     | 4      |
@@ -175,6 +190,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🐏 Cartigrade
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 4⚡  | 3     | 5      |
@@ -185,6 +201,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🦁 Tardigreat
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 4⚡  | 4     | 4      |
@@ -195,6 +212,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 👜 Tardislayed
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 2⚡  | 2     | 3      |
@@ -205,6 +223,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 💰 Tardipaid
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 2⚡  | 2     | 2      |
@@ -215,6 +234,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 💖 Tardibabe
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 1⚡  | 1     | 3      |
@@ -225,6 +245,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 ---
 
 ### 🤝 Tarditrade
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 1⚡  | 1     | 1      |
@@ -239,6 +260,7 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 Supporters are non-Cardigrade cards that provide passive or strategic effects without engaging in combat.
 
 ### 🌿 Moss Colony
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 2⚡  | 0     | 3      |
@@ -250,8 +272,8 @@ Supporters are non-Cardigrade cards that provide passive or strategic effects wi
 
 ## Card Index
 
-| Card                  | Cost | P/H  | Type      | Ability Name            |
-|-----------------------|------|------|-----------|-------------------------|
+| Card                  | Cost | P/H  | Type       | Ability Name            |
+|-----------------------|------|------|------------|-------------------------|
 | Astrograde            | 3    | 3/2  | Cardigrade | To the Moon             |
 | Dr. Beach             | 2    | 3/2  | Cardigrade | Starship Navigator      |
 | Guardigrade           | 5    | 5/3  | Cardigrade | Shield of Faith         |
