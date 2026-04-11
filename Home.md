@@ -22,4 +22,4 @@ The game rewards clever sequencing, energy management, and knowing when to block
 
 ---
 
-*Last updated: April 2026*
+*Last updated: 2026-04-11*
