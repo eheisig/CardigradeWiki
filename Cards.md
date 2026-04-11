@@ -1,3 +1,9 @@
+---
+title: Cards
+nav_order: 3
+permalink: /cards
+---
+
 # 🃏 Cards
 
 All cards in the current Cardigrades set. Each entry shows the card's stats, ability, and Block effect.

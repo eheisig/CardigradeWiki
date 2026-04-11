@@ -1,3 +1,9 @@
+---
+title: Home
+nav_order: 1
+permalink: /
+---
+
 # 🦠 Cardigrades — Wiki
 
 > *A micro-creature card game of survival, strategy, and block-busting.*
@@ -8,9 +14,9 @@ Welcome to the Cardigrades wiki! Use the links below to navigate.
 
 ## 📚 Contents
 
-- [Rules & Gameplay](./Rules.md)
-- [Cards](./Cards.md)
-- [Glossary](./Glossary.md)
+- [Rules & Gameplay](rules)
+- [Cards](cards)
+- [Glossary](glossary)
 
 ---
 

@@ -1,3 +1,9 @@
+---
+title: Glossary
+nav_order: 4
+permalink: /glossary
+---
+
 # 📖 Glossary
 
 A reference for all terms used in Cardigrades.
@@ -114,4 +120,4 @@ A powerful card with special play conditions beyond just paying its energy cost.
 
 ---
 
-*Back to [Home](./Home.md)*
+*Back to [Home](/)*

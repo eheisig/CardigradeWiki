@@ -1,3 +1,9 @@
+---
+title: Rules & Gameplay
+nav_order: 2
+permalink: /rules
+---
+
 # 📜 Rules & Gameplay
 
 ## Overview
