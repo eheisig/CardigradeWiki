@@ -31,4 +31,4 @@ The game rewards clever sequencing, energy management, and knowing when to block
 
 ---
 
-*Last updated: 2026-04-11*
+*Last updated: {{ site.time | date: "%Y-%m-%d" }}*
