@@ -17,7 +17,7 @@ Click any card image to view it full-size.
 ### 🚀 Astrograde
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Astrograde_.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Astrograde_.png\' | relative_url }}" alt="Astrograde">
+<img class="card-img" src="{{ '/assets/images/cards/Astrograde_.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Astrograde_.png' | relative_url }}" alt="Astrograde">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>3⚡</span>
@@ -34,7 +34,7 @@ Click any card image to view it full-size.
 ### 🔭 Dr. Beach
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Dr_Beach.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Dr_Beach.png\' | relative_url }}" alt="Dr. Beach">
+<img class="card-img" src="{{ '/assets/images/cards/Dr_Beach.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Dr_Beach.png' | relative_url }}" alt="Dr. Beach">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>2⚡</span>
@@ -51,7 +51,7 @@ Click any card image to view it full-size.
 ### 🛡️ Guardigrade
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Gaurdigrade_.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Gaurdigrade_.png\' | relative_url }}" alt="Guardigrade">
+<img class="card-img" src="{{ '/assets/images/cards/Gaurdigrade_.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Gaurdigrade_.png' | relative_url }}" alt="Guardigrade">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>5⚡</span>
@@ -69,7 +69,7 @@ Click any card image to view it full-size.
 ### 🍄 Hypnosporum
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Hypnosporum.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Hypnosporum.png\' | relative_url }}" alt="Hypnosporum">
+<img class="card-img" src="{{ '/assets/images/cards/Hypnosporum.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Hypnosporum.png' | relative_url }}" alt="Hypnosporum">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>3⚡</span>
@@ -86,7 +86,7 @@ Click any card image to view it full-size.
 ### 📗 Dr. St Clair
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Dr_St_Clair.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Dr_St_Clair.png\' | relative_url }}" alt="Dr. St Clair">
+<img class="card-img" src="{{ '/assets/images/cards/Dr_St_Clair.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Dr_St_Clair.png' | relative_url }}" alt="Dr. St Clair">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>3⚡</span>
@@ -103,7 +103,7 @@ Click any card image to view it full-size.
 ### 🦛 Tardigiant
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Tardigiant_.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Tardigiant_.png\' | relative_url }}" alt="Tardigiant">
+<img class="card-img" src="{{ '/assets/images/cards/Tardigiant_.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Tardigiant_.png' | relative_url }}" alt="Tardigiant">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>6⚡</span>
@@ -121,7 +121,7 @@ Click any card image to view it full-size.
 ### 🎨 Artigrade
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Artigrade_.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Artigrade_.png\' | relative_url }}" alt="Artigrade">
+<img class="card-img" src="{{ '/assets/images/cards/Artigrade_.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Artigrade_.png' | relative_url }}" alt="Artigrade">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>3⚡</span>
@@ -138,7 +138,7 @@ Click any card image to view it full-size.
 ### 🕊️ Martyrgrade
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Martyrgrade.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Martyrgrade.png\' | relative_url }}" alt="Martyrgrade">
+<img class="card-img" src="{{ '/assets/images/cards/Martyrgrade.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Martyrgrade.png' | relative_url }}" alt="Martyrgrade">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>2⚡</span>
@@ -155,7 +155,7 @@ Click any card image to view it full-size.
 ### 🎯 Tardifate
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Tardifate.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Tardifate.png\' | relative_url }}" alt="Tardifate">
+<img class="card-img" src="{{ '/assets/images/cards/Tardifate.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Tardifate.png' | relative_url }}" alt="Tardifate">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>1⚡</span>
@@ -172,7 +172,7 @@ Click any card image to view it full-size.
 ### 💧 Crudegrade
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Crudegrade.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Crudegrade.png\' | relative_url }}" alt="Crudegrade">
+<img class="card-img" src="{{ '/assets/images/cards/Crudegrade.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Crudegrade.png' | relative_url }}" alt="Crudegrade">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>2⚡</span>
@@ -189,7 +189,7 @@ Click any card image to view it full-size.
 ### 📦 Cargograde
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Cargograde.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Cargograde.png\' | relative_url }}" alt="Cargograde">
+<img class="card-img" src="{{ '/assets/images/cards/Cargograde.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Cargograde.png' | relative_url }}" alt="Cargograde">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>4⚡</span>
@@ -206,7 +206,7 @@ Click any card image to view it full-size.
 ### 🪐 Exocosmic Regolith
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Exocosmic_Regolith.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Exocosmic_Regolith.png\' | relative_url }}" alt="Exocosmic Regolith">
+<img class="card-img" src="{{ '/assets/images/cards/Exocosmic_Regolith.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Exocosmic_Regolith.png' | relative_url }}" alt="Exocosmic Regolith">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>3⚡</span>
@@ -223,7 +223,7 @@ Click any card image to view it full-size.
 ### 😎 Yung Grady
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Yung_Grady.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Yung_Grady.png\' | relative_url }}" alt="Yung Grady">
+<img class="card-img" src="{{ '/assets/images/cards/Yung_Grady.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Yung_Grady.png' | relative_url }}" alt="Yung Grady">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>4⚡</span>
@@ -240,7 +240,7 @@ Click any card image to view it full-size.
 ### 🤝 Tarditrade
 
 <div class="card-entry">
-<img class="card-img" src="{{ \'/assets/images/cards/Tarditrade_.png\' | relative_url }}" data-full-src="{{ \'/assets/images/cards/full/Tarditrade_.png\' | relative_url }}" alt="Tarditrade">
+<img class="card-img" src="{{ '/assets/images/cards/Tarditrade_.png' | relative_url }}" data-full-src="{{ '/assets/images/cards/full/Tarditrade_.png' | relative_url }}" alt="Tarditrade">
 <div class="card-details">
 <div class="card-stats">
 <span class="stat-pill"><span class="lbl">Cost</span>1⚡</span>
