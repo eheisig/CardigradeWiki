@@ -16,6 +16,7 @@ Welcome to the Cardigrades wiki! Use the links below to navigate.
 
 ## 📚 Contents
 
+- [History & Background](history)
 - [Rules & Gameplay](rules)
 - [Cards](cards)
 - [Glossary](glossary)
