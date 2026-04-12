@@ -1,5 +1,7 @@
 title: "Cardigrades Wiki"
 description: "The official wiki for the Cardigrades IRL card game."
+url: "https://eheisig.com"
+baseurl: "/CardigradeWiki"
 
 remote_theme: just-the-docs/just-the-docs
 
