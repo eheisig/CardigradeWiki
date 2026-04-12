@@ -30,7 +30,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Attach click handlers to all card thumbnails
   document.querySelectorAll('.card-img').forEach(img => {
-    img.addEventListener('click', () => openLightbox(img.src, img.alt));
+    const fullSrc = img.dataset.fullSrc || img.src; // prefer high-res if provided
+    img.addEventListener('click', () => openLightbox(fullSrc, img.alt));
   });
 
   // Close on overlay background click (not on the image itself)
