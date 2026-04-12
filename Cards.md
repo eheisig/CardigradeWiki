@@ -17,6 +17,8 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 
 ### 🚀 Astrograde
 
+![Astrograde]({{ '/assets/images/cards/Astrograde_.png' | relative_url }}){: .card-img}
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 3⚡  | 3     | 2      |
@@ -24,9 +26,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 **Ability — To the Moon:** *Play: next turn, gain +1 bonus energy.*  
 **Block:** Summon me with no cost.
 
+<div style="clear:both"></div>
+
 ---
 
 ### 🔭 Dr. Beach
+
+![Dr. Beach]({{ '/assets/images/cards/Dr_Beach.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -37,9 +43,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 
 > *Quinn's Note: Dr. Beach at the helm of a spacecraft, looking out at Tardigrades floating in space.*
 
+<div style="clear:both"></div>
+
 ---
 
 ### 🛡️ Guardigrade
+
+![Guardigrade]({{ '/assets/images/cards/Gaurdigrade_.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -51,9 +61,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 
 > *Quinn's Note: A Paladin Tardigrade with a shield and sword!*
 
+<div style="clear:both"></div>
+
 ---
 
 ### 🍄 Hypnosporum
+
+![Hypnosporum]({{ '/assets/images/cards/Hypnosporum.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -62,9 +76,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 **Ability — The Feast:** *Play: steal an enemy Cardigrade with ≤4 health. Discard me after I'm played.*  
 **Block:** Play me for free.
 
+<div style="clear:both"></div>
+
 ---
 
 ### 📗 Dr. St Clair
+
+![Dr. St Clair]({{ '/assets/images/cards/Dr_St_Clair.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -75,9 +93,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 
 > *Quinn's Note: Dr. St Clair with a journal, noting the forming Martian Tardigrade army from the Regolith card.*
 
+<div style="clear:both"></div>
+
 ---
 
 ### 🦛 Tardigiant
+
+![Tardigiant]({{ '/assets/images/cards/Tardigiant_.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -86,9 +108,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 **Ability — HUGE:** *Just a big guy 🙂. Counts as 2 Block cards.*  
 **Block:** I count as **two** Block cards (must be attacked twice).
 
+<div style="clear:both"></div>
+
 ---
 
 ### 🎨 Artigrade
+
+![Artigrade]({{ '/assets/images/cards/Artigrade_.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -97,9 +123,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 **Ability — Water Paints:** *Play: gain ⚡ equal to the total power of all Cardigrades on your field.*  
 **Block:** Draw 3 and shuffle me into your deck.
 
+<div style="clear:both"></div>
+
 ---
 
 ### 🕊️ Martyrgrade
+
+![Martyrgrade]({{ '/assets/images/cards/Martyrgrade.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -108,9 +138,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 **Ability — The Large Leap for Grade Kind:** *On death: draw 2 cards.*  
 **Block:** Gain 1 energy.
 
+<div style="clear:both"></div>
+
 ---
 
 ### 🎯 Tardifate
+
+![Tardifate]({{ '/assets/images/cards/Tardifate.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -119,9 +153,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 **Ability — Cunning:** *When attacking the opponent directly, remove extra Block cards equal to my power.*  
 **Block:** Play me for free.
 
+<div style="clear:both"></div>
+
 ---
 
 ### 💧 Crudegrade
+
+![Crudegrade]({{ '/assets/images/cards/Crudegrade.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -130,9 +168,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 **Ability — Muddle:** *Play: set target Cardigrade's stats to 2/2.*  
 **Block:** Set a friendly Cardigrade's stats to 4/4.
 
+<div style="clear:both"></div>
+
 ---
 
 ### 📦 Cargograde
+
+![Cargograde]({{ '/assets/images/cards/Cargograde.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -141,9 +183,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 **Ability — Caboose:** *Active (free, once per turn): swap a card in hand for one of your Block cards. On death: shuffle me back into the deck.*  
 **Block:** Add me to your hand.
 
+<div style="clear:both"></div>
+
 ---
 
 ### 🪐 Exocosmic Regolith
+
+![Exocosmic Regolith]({{ '/assets/images/cards/Exocosmic_Regolith.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -152,9 +198,13 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 **Ability — Restore Nitrogen:** *Passive: all your Cardigrades have at least 4 power.*  
 **Block:** Give a Cardigrade +4/+0.
 
+<div style="clear:both"></div>
+
 ---
 
 ### 😎 Yung Grady
+
+![Yung Grady]({{ '/assets/images/cards/Yung_Grady.png' | relative_url }}){: .card-img}
 
 | Cost | Power | Health |
 |------|-------|--------|
@@ -162,6 +212,8 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 
 **Ability — Mr Clean:** *Cannot be discarded or drop below 1 health. The opponent may attack you directly only if Yung Grady is your only Cardigrade and is at 1 health.*  
 **Block:** Yung Grady summons himself!
+
+<div style="clear:both"></div>
 
 ---
 
@@ -246,12 +298,16 @@ All cards in the current Cardigrades set. Each entry shows the card's stats, abi
 
 ### 🤝 Tarditrade
 
+![Tarditrade]({{ '/assets/images/cards/Tarditrade_.png' | relative_url }}){: .card-img}
+
 | Cost | Power | Health |
 |------|-------|--------|
 | 1⚡  | 1     | 1      |
 
 **Ability — Shady Purchase:** *End of your turn: draw an extra card.*  
 **Block:** Steal a random card from the enemy's hand.
+
+<div style="clear:both"></div>
 
 ---
 
@@ -290,7 +346,7 @@ Supporters are non-Cardigrade cards that provide passive or strategic effects wi
 | Tardifreight Train    | 7    | 7/7  | Cardigrade | Leaving the Station     |
 | Tardijade             | 2    | 1/4  | Cardigrade | Soil Eater              |
 | Cartigrade            | 4    | 3/5  | Cardigrade | RAM                     |
-| Tardigreat            | 4    | 4/4  | Cardigrade | Massive Ego             |
+| Tardigreat            | 4    | 4/4  | Cardigrade | Massive Eco             |
 | Tardislayed           | 2    | 2/3  | Cardigrade | Handbag                 |
 | Tardipaid             | 2    | 2/2  | Cardigrade | Embezzle                |
 | Tardibabe             | 1    | 1/3  | Cardigrade | Allure                  |

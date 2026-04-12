@@ -4,7 +4,9 @@ nav_order: 1
 permalink: /
 ---
 
-# 🦠 Cardigrades — Wiki
+![Cardigrades Logo]({{ '/assets/images/logo.png' | relative_url }}){: style="display:block; margin: 0 auto 1.5rem; max-width: 340px;"}
+
+# Cardigrades — Wiki
 
 > *A micro-creature card game of survival, strategy, and block-busting.*
 

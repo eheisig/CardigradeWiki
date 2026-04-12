@@ -1,9 +1,11 @@
-title: "🦠 Cardigrades Wiki"
+title: "Cardigrades Wiki"
 description: "The official wiki for the Cardigrades IRL card game."
 
 remote_theme: just-the-docs/just-the-docs
 
 color_scheme: dark
+
+logo: "assets/images/logo.png"
 
 search_enabled: true
 heading_anchors: true
